@@ -1,0 +1,22 @@
+# Keep dataset instructions and exclude downloaded data
+**/data/*
+!**/data/README.md
+*.csv
+*.parquet
+*.zip
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.h5
+*.pkl
+*.safetensors
+checkpoint-*/
+C2_t5_checkpoints/
+t5_small_files/
+
+# Local environments and temporary files
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
