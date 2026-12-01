@@ -1,13 +1,20 @@
-# Keep dataset instructions and exclude downloaded data
+# Downloaded data in task folders
 **/data/*
 !**/data/README.md
-*.csv
+
+# A3 notebook, if stored in its original data folder
+!A3_Dry_Bean/data/A3_notebook.ipynb
+
+# Raw datasets and downloaded archives
+winemag-data-130k-v2.csv
+fake_job_postings.csv
 *.parquet
 *.zip
 
 # Model weights and checkpoints
 *.pt
 *.pth
+*.ckpt
 *.h5
 *.pkl
 *.safetensors
@@ -15,8 +22,8 @@ checkpoint-*/
 C2_t5_checkpoints/
 t5_small_files/
 
-# Local environments and temporary files
-.venv/
-venv/
+# Python, Jupyter and local environments
 __pycache__/
 .ipynb_checkpoints/
+.venv/
+venv/
